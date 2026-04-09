@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Check_progress">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check your progress"
+            android:textColor="#3F51B5"
+            android:background="#4CAF50"
+            android:textAlignment="center"
+            android:textSize="20dp"
+            android:padding="10dp"
+            android:layout_marginTop="20dp"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/image3"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CHECK PROGRESS\n1.ymptoms
+Are their symptoms reducing, staying the same, or worsening?
+Example: less pain, fewer headaches, reduced fever, easier breathing
+\n\n2. Vital Signs
+
+These are basic indicators of body function:
+
+Temperature (fever going down is a good sign)
+Heart rate
+Blood pressure
+Breathing rate
+\n\n3. Energy Levels
+Are they more active than before?
+Less fatigue or weakness?
+\n\n4. Appetite and Hydration
+Eating and drinking normally again is usually a good sign
+Improved appetite often means recovery is progressing
+\n\n5. Sleep Quality
+Better sleep or more regular sleep patterns
+Less discomfort at night
+\n\n6. Mobility and Daily Activities
+Can they move around more easily?
+Are they returning to normal daily tasks?
+\n\n7. Mental and Emotional State
+Mood improvements
+Less stress, anxiety, or confusion
+\n\n8. Medical Feedback
+Doctor’s reports, lab results, or scans
+Medication response (working well or causing side effects)
+\n\n9. Weight Changes (if relevant)
+Healthy weight gain or loss depending on the condition
+\n\n10. Consistency Over Time
+Progress isn’t just one good day — look for steady improvement over days/weeks"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

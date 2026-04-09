@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Nutrition_Advice">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nutrition Update"
+            android:textColor="#3F51B5"
+            android:background="#4CAF50"
+            android:textAlignment="center"
+            android:textSize="20dp"
+            android:padding="10dp"
+            android:layout_marginTop="20dp"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/image5"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nutrition\n1.have better and good nitrition to keep your body healthy and strong\n2.fruits and greens are the advisable to keep your body fight agaist diseases\n3.Have good neutritional foods for good body grwoth and development
+\n4. Have freshly made traditional foods to keeps your body stog ans defend yourself from deseases"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

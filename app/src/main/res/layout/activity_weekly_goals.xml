@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Weekly_goals">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/goals"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weekly Adivice"
+            android:textColor="#3F51B5"
+            android:background="#4CAF50"
+            android:textAlignment="center"
+            android:textSize="20dp"
+            android:padding="10dp"
+            android:layout_marginTop="20dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="\ weekly advice\n\n\1. Focus on consistency, not perfection
+You don’t need to eat “perfectly” every day. Small, consistent healthy choices matter more than strict rules.
+
+\n\n2. Plan your meals ahead
+Decide what you’ll eat during the week to avoid last-minute unhealthy choices. Even a simple plan helps.
+
+\n\n3. Stay hydrated
+Drink enough water daily—it helps control hunger and keeps your body functioning well.
+
+\n\n4. Don’t skip meals
+Skipping meals can lead to overeating later. Try to eat balanced meals regularly.
+
+\n\n\5. Include whole foods
+Eat more fruits, vegetables, whole grains, and proteins. Reduce processed foods and sugary snacks.
+
+\n\n\6. Watch portion sizes
+Even healthy food can be too much. Learn to eat until you’re satisfied, not overly full.
+
+\n\n\7. Allow some flexibility
+It’s okay to treat yourself once in a while. A balanced diet includes enjoyment too.
+
+\n\n\8. Track your progress
+Keep a simple record of what you eat or how you feel—it helps you stay aware and improve.
+
+\n\n\9. Listen to your body
+Eat when you’re hungry, stop when you’re full, and notice how foods make you feel.
+
+10. Stay patient
+Results take time. Focus on building habits, not quick fixes."/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
